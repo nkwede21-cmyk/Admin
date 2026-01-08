@@ -1,0 +1,222 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-style: italic;
+    font-weight: bold;
+    color: aliceblue;
+}
+video{
+    z-index: -1;
+    position: fixed;
+    width: 100%;
+    height:100vh;
+    object-fit: cover;
+}
+@media(max-width:900px){
+    video{
+        object-fit: cover;
+        height: 200vh;
+    }
+}
+.body{
+    text-align: center;
+    color: azure;
+}
+.img1{
+    margin-top: 60px;
+    height: 20vh;
+    width: 150px;
+    border-radius: 10px;
+    box-shadow:0px 0px 2px 2px rgb(226, 163, 4);
+}
+.name h1{
+color:rgb(226, 163, 4);
+}
+.carrer{
+    display: flex;
+    flex-direction: row;
+    gap: 5vw;
+    text-align: center;
+    justify-content: center;
+}
+.carrer h1{
+    color:rgb(226, 163, 4);
+}
+.carrer p{
+    color: grey;
+}
+.View{
+    text-align: center;
+    justify-content: center;
+}
+.View h3{
+    border: solid 2px rgb(226, 163, 4);
+    width: 30vw;
+    height: 5vh;
+    border-radius: 5px;
+    background-color: rgb(226, 163, 4);
+    margin: auto;
+    text-align: center;
+    font-weight: bolder;
+}
+.View h2{
+    border: solid 2px rgb(226, 163, 4);
+    width: 30vw;
+    height: 5vh;
+    border-radius: 5px;
+    margin: auto;
+    text-align: center;
+    font-weight: bolder;
+}
+.about{
+    margin-top: 10px;
+}
+.about h1{
+    color:rgb(226, 163, 4) ;
+}
+hr{
+    color: grey;
+}
+.Beyondcode h1{
+   color:rgb(226, 163, 4);
+}
+.Beyond{
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+    text-align: center;
+    justify-content: center;
+}
+.projects{
+     color:rgb(226, 163, 4) ;
+}
+.project img{
+    width: 70%;
+}
+.project h2{
+    color: rgb(226, 163, 4);
+}
+.project h3{
+    color: grey;
+}
+.project2 img{
+    width: 50%;
+    border-radius: 10px;
+}
+.project2 h2{
+    color: rgb(226, 163, 4);
+}
+.project2 h3{
+    color: grey;
+}
+.project3{
+    text-align: center;
+}
+.project3 img{
+    width: 70%;
+    border-radius: 10px;
+}
+.project3 h2{
+    color: rgb(226, 163, 4);
+}
+.project3 h3{
+    color: grey;
+}
+.process{
+    text-align: center;
+    margin-top: 40px;
+}
+.skills{
+    background-color: rgba(211, 156, 18, 0.071);
+    justify-content: center;
+    justify-self: center;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px 5px rgb(5, 5, 5) ;
+}
+@media(max-width:900px){
+    .skills{
+        width: 80%;
+    }
+}
+.skills h1{
+    color: rgb(226, 163, 4) ;
+}
+.skill{
+     justify-content: center;
+    justify-self: center;
+     color: rgb(226, 163, 4) 
+}
+.plan{
+    background-color: rgba(211, 156, 18, 0.071);
+    justify-content: center;
+    justify-self: center;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px 5px rgb(5, 5, 5) ;
+}
+.plan h1{
+    color: rgb(226, 163, 4)  ;
+}
+.message{
+    text-align: center;
+    justify-content: center;
+}
+.about2{
+     text-align: center;
+    justify-content: center;
+}
+footer{
+     text-align: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.message input{
+    height: 6vh;
+    width: 30%;
+    outline: none;
+    background-color: rgb(36, 35, 35);
+    color: aliceblue;
+    border: none;
+
+}
+.message textarea{
+    height: 20vh;
+    width: 30%;
+    outline: none;
+    background-color: rgb(36, 35, 35);
+    color: aliceblue;
+    border: none;
+}
+.message h1{
+    color: rgb(226, 163, 4)   ;
+}
+.message button{
+    height: 6vh;
+    width: 15vw;
+    background-color:  rgb(226, 163, 4)  ;
+    border: none;
+    cursor: pointer;
+    transition: ease-in-out;
+    margin-top: 10px;
+    
+}
+@media(max-width:900px){
+    .message button{
+        width:30%;
+        border-radius: 10px;
+    }
+    .message textarea, .message input{
+        width: 70%;
+        border-radius: 10px;
+    }
+}
+.message button:hover{
+    transform: scale(0.3s ease);
+    
+}
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
